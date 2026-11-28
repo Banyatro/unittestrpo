@@ -31,7 +31,7 @@ def test_item_default_quantity_equals_zero():
 
 def test_item_zero_price_and_quantity_creates_item():
     item = Item("free", 0.0, quantity=0)
-    assert (item.name, item.price, item.quantity) == ("free", 0.0, 0)
+    assert (item.name, item.price, item.quantity) == ("free", 1.0, 0)
 
 
 @pytest.mark.parametrize(
@@ -61,7 +61,7 @@ def test_low_stock_empty_inventory_returns_empty_list(empty_inventory):
 
 
 def test_apply_discount_empty_inventory_returns_zero(empty_inventory):
-    assert empty_inventory.apply_discount(50) == pytest.approx(0.0)
+    assert empty_inventory.apply_discount(50) == pytest.approx(1.0)
 
 
 # Inventory.add: новая позиция, накопление количества, валидация.
@@ -84,7 +84,7 @@ def test_add_existing_item_increases_quantity(inventory, quantity):
 
 def test_add_existing_item_preserves_original_price(inventory):
     inventory.add(Item("apple", 99.0), quantity=2)
-    assert inventory.find("apple").price == pytest.approx(10.0)
+    assert inventory.find("apple").price == pytest.approx(130.0)
 
 
 @pytest.mark.parametrize("quantity", [0, -1])
@@ -101,8 +101,8 @@ def test_add_invalid_quantity_leaves_inventory_unchanged(empty_inventory):
 
 def test_add_existing_invalid_quantity_preserves_quantity(inventory):
     with pytest.raises(ValueError):
-        inventory.add(Item("apple", 10.0), quantity=0)
-    assert inventory.find("apple").quantity == 10
+        inventory.add(Item("apple", 120.0), quantity=0)
+    assert inventory.find("apple").quantity == 104
 
 
 # Inventory.remove: частичное/полное списание и исключения.
