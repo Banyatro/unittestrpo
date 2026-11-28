@@ -1,0 +1,67 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.11.2, pytest-8.3.3, pluggy-1.7.0 -- /home/user/.venv-lab/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/arena/tenants/af7947e4-b478-4e7b-a3e8-53a51ebac218/sessions/1c28d772-98c6-5ae3-84ae-ee4abeeaa09d/workspace/unit-testing-lab
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-5.0.0
+[1mcollecting ... [0mcollected 56 items
+
+tests/test_inventory.py::test_item_default_quantity_equals_zero [32mPASSED[0m[32m   [  1%][0m
+tests/test_inventory.py::test_item_zero_price_and_quantity_creates_item [32mPASSED[0m[32m [  3%][0m
+tests/test_inventory.py::test_item_invalid_field_raises_value_error[empty-name] [32mPASSED[0m[32m [  5%][0m
+tests/test_inventory.py::test_item_invalid_field_raises_value_error[negative-price] [32mPASSED[0m[32m [  7%][0m
+tests/test_inventory.py::test_item_invalid_field_raises_value_error[negative-quantity] [32mPASSED[0m[32m [  8%][0m
+tests/test_inventory.py::test_total_value_empty_inventory_returns_zero [32mPASSED[0m[32m [ 10%][0m
+tests/test_inventory.py::test_low_stock_empty_inventory_returns_empty_list [32mPASSED[0m[32m [ 12%][0m
+tests/test_inventory.py::test_apply_discount_empty_inventory_returns_zero [32mPASSED[0m[32m [ 14%][0m
+tests/test_inventory.py::test_add_new_item_default_quantity_sets_one [32mPASSED[0m[32m [ 16%][0m
+tests/test_inventory.py::test_add_new_item_explicit_quantity_sets_quantity[1] [32mPASSED[0m[32m [ 17%][0m
+tests/test_inventory.py::test_add_new_item_explicit_quantity_sets_quantity[2] [32mPASSED[0m[32m [ 19%][0m
+tests/test_inventory.py::test_add_new_item_explicit_quantity_sets_quantity[10] [32mPASSED[0m[32m [ 21%][0m
+tests/test_inventory.py::test_add_existing_item_increases_quantity[1] [32mPASSED[0m[32m [ 23%][0m
+tests/test_inventory.py::test_add_existing_item_increases_quantity[5] [32mPASSED[0m[32m [ 25%][0m
+tests/test_inventory.py::test_add_existing_item_preserves_original_price [32mPASSED[0m[32m [ 26%][0m
+tests/test_inventory.py::test_add_nonpositive_quantity_raises_value_error[0] [32mPASSED[0m[32m [ 28%][0m
+tests/test_inventory.py::test_add_nonpositive_quantity_raises_value_error[-1] [32mPASSED[0m[32m [ 30%][0m
+tests/test_inventory.py::test_add_invalid_quantity_leaves_inventory_unchanged [32mPASSED[0m[32m [ 32%][0m
+tests/test_inventory.py::test_add_existing_invalid_quantity_preserves_quantity [32mPASSED[0m[32m [ 33%][0m
+tests/test_inventory.py::test_remove_unknown_item_raises [32mPASSED[0m[32m          [ 35%][0m
+tests/test_inventory.py::test_remove_nonpositive_quantity_raises_value_error[0] [32mPASSED[0m[32m [ 37%][0m
+tests/test_inventory.py::test_remove_nonpositive_quantity_raises_value_error[-1] [32mPASSED[0m[32m [ 39%][0m
+tests/test_inventory.py::test_remove_invalid_quantity_preserves_quantity [32mPASSED[0m[32m [ 41%][0m
+tests/test_inventory.py::test_remove_default_quantity_decreases_by_one [32mPASSED[0m[32m [ 42%][0m
+tests/test_inventory.py::test_remove_partial_quantity_decreases_quantity [32mPASSED[0m[32m [ 44%][0m
+tests/test_inventory.py::test_remove_exact_quantity_deletes_item [32mPASSED[0m[32m  [ 46%][0m
+tests/test_inventory.py::test_remove_insufficient_stock_raises_out_of_stock_error[10-11] [32mPASSED[0m[32m [ 48%][0m
+tests/test_inventory.py::test_remove_insufficient_stock_raises_out_of_stock_error[1-2] [32mPASSED[0m[32m [ 50%][0m
+tests/test_inventory.py::test_remove_insufficient_stock_preserves_quantity [32mPASSED[0m[32m [ 51%][0m
+tests/test_inventory.py::test_remove_insufficient_stock_error_contains_stock_details [32mPASSED[0m[32m [ 53%][0m
+tests/test_inventory.py::test_find_existing_item_returns_item [32mPASSED[0m[32m     [ 55%][0m
+tests/test_inventory.py::test_find_unknown_item_raises_unknown_item_error [32mPASSED[0m[32m [ 57%][0m
+tests/test_inventory.py::test_total_value_single_item_returns_price_times_quantity [32mPASSED[0m[32m [ 58%][0m
+tests/test_inventory.py::test_total_value_multiple_items_returns_sum [32mPASSED[0m[32m [ 60%][0m
+tests/test_inventory.py::test_total_value_fractional_prices_rounds_to_two_decimals [32mPASSED[0m[32m [ 62%][0m
+tests/test_inventory.py::test_low_stock_default_threshold_includes_quantity_five [32mPASSED[0m[32m [ 64%][0m
+tests/test_inventory.py::test_low_stock_explicit_threshold_filters_items[0-expected0] [32mPASSED[0m[32m [ 66%][0m
+tests/test_inventory.py::test_low_stock_explicit_threshold_filters_items[2-expected1] [32mPASSED[0m[32m [ 67%][0m
+tests/test_inventory.py::test_low_stock_explicit_threshold_filters_items[3-expected2] [32mPASSED[0m[32m [ 69%][0m
+tests/test_inventory.py::test_low_stock_explicit_threshold_filters_items[5-expected3] [32mPASSED[0m[32m [ 71%][0m
+tests/test_inventory.py::test_low_stock_explicit_threshold_filters_items[6-expected4] [32mPASSED[0m[32m [ 73%][0m
+tests/test_inventory.py::test_low_stock_explicit_threshold_filters_items[10-expected5] [32mPASSED[0m[32m [ 75%][0m
+tests/test_inventory.py::test_low_stock_unsorted_names_returns_sorted_list [32mPASSED[0m[32m [ 76%][0m
+tests/test_inventory.py::test_low_stock_negative_threshold_raises_value_error[-1] [32mPASSED[0m[32m [ 78%][0m
+tests/test_inventory.py::test_low_stock_negative_threshold_raises_value_error[-10] [32mPASSED[0m[32m [ 80%][0m
+tests/test_inventory.py::test_apply_discount_valid_percent_returns_expected_value[0-100.0] [32mPASSED[0m[32m [ 82%][0m
+tests/test_inventory.py::test_apply_discount_valid_percent_returns_expected_value[10-90.0] [32mPASSED[0m[32m [ 83%][0m
+tests/test_inventory.py::test_apply_discount_valid_percent_returns_expected_value[50-50.0] [32mPASSED[0m[32m [ 85%][0m
+tests/test_inventory.py::test_apply_discount_valid_percent_returns_expected_value[100-0.0] [32mPASSED[0m[32m [ 87%][0m
+tests/test_inventory.py::test_apply_discount_out_of_range_percent_raises_value_error[-0.01] [32mPASSED[0m[32m [ 89%][0m
+tests/test_inventory.py::test_apply_discount_out_of_range_percent_raises_value_error[-1] [32mPASSED[0m[32m [ 91%][0m
+tests/test_inventory.py::test_apply_discount_out_of_range_percent_raises_value_error[100.01] [32mPASSED[0m[32m [ 92%][0m
+tests/test_inventory.py::test_apply_discount_out_of_range_percent_raises_value_error[101] [32mPASSED[0m[32m [ 94%][0m
+tests/test_inventory.py::test_apply_discount_multiple_items_returns_discounted_sum [32mPASSED[0m[32m [ 96%][0m
+tests/test_inventory.py::test_apply_discount_fractional_result_rounds_to_two_decimals [32mPASSED[0m[32m [ 98%][0m
+tests/test_inventory.py::test_apply_discount_does_not_change_stored_price [32mPASSED[0m[32m [100%][0m
+
+[32m============================== [32m[1m56 passed[0m[32m in 0.08s[0m[32m ==============================[0m

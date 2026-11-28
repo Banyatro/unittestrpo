@@ -1,0 +1,23 @@
+Import after extraction: OK
+============================= test session starts ==============================
+platform linux -- Python 3.11.2, pytest-8.3.3, pluggy-1.7.0
+rootdir: /home/user/archive-check/unit-testing-lab
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-5.0.0
+collected 56 items
+
+tests/test_inventory.py ................................................ [ 85%]
+........                                                                 [100%]
+
+---------- coverage: platform linux, python 3.11.2-final-0 -----------
+Name               Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------
+src/__init__.py        0      0      0      0   100%
+src/inventory.py      50      0     24      0   100%
+--------------------------------------------------------------
+TOTAL                 50      0     24      0   100%
+
+Required test coverage of 85% reached. Total coverage: 100.00%
+
+============================== 56 passed in 0.19s ==============================

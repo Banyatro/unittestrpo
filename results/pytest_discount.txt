@@ -1,0 +1,23 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.11.2, pytest-8.3.3, pluggy-1.7.0 -- /home/user/.venv-lab/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/arena/tenants/af7947e4-b478-4e7b-a3e8-53a51ebac218/sessions/1c28d772-98c6-5ae3-84ae-ee4abeeaa09d/workspace/unit-testing-lab
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-5.0.0
+[1mcollecting ... [0mcollected 56 items / 44 deselected / 12 selected
+
+tests/test_inventory.py::test_apply_discount_empty_inventory_returns_zero [32mPASSED[0m[32m [  8%][0m
+tests/test_inventory.py::test_apply_discount_valid_percent_returns_expected_value[0-100.0] [32mPASSED[0m[32m [ 16%][0m
+tests/test_inventory.py::test_apply_discount_valid_percent_returns_expected_value[10-90.0] [32mPASSED[0m[32m [ 25%][0m
+tests/test_inventory.py::test_apply_discount_valid_percent_returns_expected_value[50-50.0] [32mPASSED[0m[32m [ 33%][0m
+tests/test_inventory.py::test_apply_discount_valid_percent_returns_expected_value[100-0.0] [32mPASSED[0m[32m [ 41%][0m
+tests/test_inventory.py::test_apply_discount_out_of_range_percent_raises_value_error[-0.01] [32mPASSED[0m[32m [ 50%][0m
+tests/test_inventory.py::test_apply_discount_out_of_range_percent_raises_value_error[-1] [32mPASSED[0m[32m [ 58%][0m
+tests/test_inventory.py::test_apply_discount_out_of_range_percent_raises_value_error[100.01] [32mPASSED[0m[32m [ 66%][0m
+tests/test_inventory.py::test_apply_discount_out_of_range_percent_raises_value_error[101] [32mPASSED[0m[32m [ 75%][0m
+tests/test_inventory.py::test_apply_discount_multiple_items_returns_discounted_sum [32mPASSED[0m[32m [ 83%][0m
+tests/test_inventory.py::test_apply_discount_fractional_result_rounds_to_two_decimals [32mPASSED[0m[32m [ 91%][0m
+tests/test_inventory.py::test_apply_discount_does_not_change_stored_price [32mPASSED[0m[32m [100%][0m
+
+[32m====================== [32m[1m12 passed[0m, [33m44 deselected[0m[32m in 0.04s[0m[32m =======================[0m

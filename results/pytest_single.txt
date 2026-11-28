@@ -1,0 +1,11 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.11.2, pytest-8.3.3, pluggy-1.7.0 -- /home/user/.venv-lab/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/arena/tenants/af7947e4-b478-4e7b-a3e8-53a51ebac218/sessions/1c28d772-98c6-5ae3-84ae-ee4abeeaa09d/workspace/unit-testing-lab
+configfile: pytest.ini
+plugins: cov-5.0.0
+[1mcollecting ... [0mcollected 1 item
+
+tests/test_inventory.py::test_remove_unknown_item_raises [32mPASSED[0m[32m          [100%][0m
+
+[32m============================== [32m[1m1 passed[0m[32m in 0.02s[0m[32m ===============================[0m
